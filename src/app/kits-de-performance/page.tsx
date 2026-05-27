@@ -18,7 +18,7 @@ export default function KitsDePerformancePage() {
         </h1>
         <p className="max-w-3xl text-base leading-relaxed text-zinc-600">
           Combinaciones listas para usar con estrategia nutricional clara. Cada kit agrupa
-          productos de YUKA para objetivos concretos: correr mejor, recuperar más rápido y sostener
+          productos de H/E para objetivos concretos: correr mejor, recuperar más rápido y sostener
           energía en el día.
         </p>
       </header>

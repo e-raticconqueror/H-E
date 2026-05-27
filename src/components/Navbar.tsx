@@ -45,7 +45,7 @@ export function Navbar() {
             onDarkHero ? "text-white" : "text-zinc-900",
           )}
         >
-          YUKA
+          H/E
         </Link>
         <nav className="hidden gap-6 text-sm font-normal md:flex">
           <Link

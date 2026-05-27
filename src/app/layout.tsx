@@ -4,7 +4,7 @@ import { LayoutShell } from "@/components/LayoutShell";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "YUKA",
+  title: "H/E",
   description: "Marketplace minimalista de nutricion deportiva.",
 };
 

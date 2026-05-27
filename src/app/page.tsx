@@ -45,7 +45,7 @@ export default function Home() {
 
       <section className="bg-[#0f1a14] px-6 py-16 text-white md:py-20">
         <div className="mx-auto w-full max-w-6xl">
-          <h2 className="mb-10 text-center text-2xl font-bold md:text-3xl">Por qué YUKA</h2>
+          <h2 className="mb-10 text-center text-2xl font-bold md:text-3xl">Por qué H/E</h2>
           <div className="grid gap-10 md:grid-cols-3 md:gap-8">
             <div className="flex flex-col items-center text-center">
               <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full border border-white/20 bg-white/5">
@@ -80,7 +80,7 @@ export default function Home() {
 
       <footer className="border-t border-white/10 bg-[#0a0a0a] px-6 py-10 text-sm text-zinc-400">
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-2 md:flex-row md:items-center md:justify-between">
-          <p className="font-normal text-white/90">YUKA © {new Date().getFullYear()}</p>
+          <p className="font-normal text-white/90">H/E © {new Date().getFullYear()}</p>
           <p className="font-normal text-zinc-500">Nutrición deportiva, con un enfoque minimalista.</p>
         </div>
       </footer>
